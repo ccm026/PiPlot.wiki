@@ -197,4 +197,44 @@ externalized configuration
 
  Absolutely no code generation and no requirement for XML configuration
 
-SpringApplication.run(Application.class, args);
+**SpringApplication.run(Application.class, args);**
+
+
+## Phase II: Start a Server on Raspberry Pi
+ **public class Webinit**
+
+ **public class Webconfig**
+
+ **public class RootConfig**
+
+A Java servlet is a Java program that extends the capabilities of a server.
+Although servlets can respond to any types of requests, they most commonly
+implement applications hosted on Web servers. Such Web servlets are the Java
+counterpart to other dynamic Web content technologies.
+
+A Java servlet processes or stores a Java class in Java EE that conforms to the
+Java Servlet API, a standard for implementing Java classes that respond to
+requests. Servlets could in principle communicate over any client–server
+protocol, but they are most often used with the HTTP protocol. Thus "servlet" is
+often used as shorthand for "HTTP servlet". Thus, a software developer may use
+a servlet to add dynamic content to a web server using the Java platform. The
+generated content is commonly HTML, but may be other data such as XML.
+Servlets can maintain state in session variables across many server transactions
+by using HTTP cookies, or URL rewriting.
+
+To deploy and run a servlet, a web container must be used. A web container
+(also known as a servlet container) is essentially the component of a web server
+that interacts with the servlets. The web container is responsible for managing
+the lifecycle of servlets, mapping a URL to a particular servlet and ensuring that
+the URL requester has the correct access rights.
+
+![](http://abhishekacharya.com.np/java/servlet/fuck-java-servlet/)
+
+The Apache Tomcat software is an open source implementation of the Java
+Servlet, JavaServer Pages, Java Expression Language and Java WebSocket
+technologies. The Java Servlet, JavaServer Pages, Java Expression Language
+and Java WebSocket specifications are developed under the Java Community
+Process. The Apache Tomcat software is developed in an open and participatory
+environment and released under the Apache License version 2. The Apache
+Tomcat project is intended to be a collaboration of the best-of-breed developers
+from around the world.
