@@ -200,6 +200,8 @@ externalized configuration
 **SpringApplication.run(Application.class, args);**
 
 
+
+
 ## Phase II: Start a Server on Raspberry Pi
  **public class Webinit**
 
@@ -228,7 +230,7 @@ that interacts with the servlets. The web container is responsible for managing
 the lifecycle of servlets, mapping a URL to a particular servlet and ensuring that
 the URL requester has the correct access rights.
 
-![](http://abhishekacharya.com.np/java/servlet/fuck-java-servlet/)
+![](http://abhishekacharya.com.np/wp-content/uploads/2018/03/75.jpg)
 
 The Apache Tomcat software is an open source implementation of the Java
 Servlet, JavaServer Pages, Java Expression Language and Java WebSocket
@@ -238,3 +240,77 @@ Process. The Apache Tomcat software is developed in an open and participatory
 environment and released under the Apache License version 2. The Apache
 Tomcat project is intended to be a collaboration of the best-of-breed developers
 from around the world.
+
+
+
+## Phase III: Design Login page
+
+**login.jsp**
+
+A login, logging in or logging on is the entering of identifier information into a
+system by a user in order to access that system. It is an integral part of computer
+security procedures.
+
+A login generally requires the user to enter two pieces of information, first a user
+name and then a password. Login page is HTML design to have a GUI interface
+on the webpage and linked to the controller.
+
+
+
+## Phase IV: Design Home page
+
+**home.jsp**
+
+A home page is a webpage that serves as the starting point of website. It is the
+default webpage that loads when you visit a web address that only contains a
+domain name. The home page is located in the root directory of a website.
+
+
+
+## Phase V: Controllers for the Login and Home Page
+
+**public class User**
+
+**public class LoginController**
+
+Annotation for mapping web requests onto specific handler classes and/or
+handler methods. The controller classes in the project handles the mapping
+requests and redirects to the path declared.
+
+Handler methods annotated with this annotation can have very flexible
+signatures. The exact details of the supported method arguments and return
+values depend on the specific @Controller model supported. Spring Web MVC
+support this annotation.
+
+**@RequestMapping** will only be processed if an appropriate HandlerMappingHandlerAdapter
+pair is configured.
+
+Configuration of User credentials and error messages are done in these classes
+of Java.
+![](https://i.stack.imgur.com/EUQXw.png)
+
+
+
+## Phase VI: Design for the Live Data plot page
+
+**graph.jsp**
+
+**public class DistanceController**
+
+LiveGraph is for real-time data visualisation, analysis and logging.
+
+### Distinctive features:
+ A real-time plotter that can automatically update graphs of your data while
+it is still being computed by your application.
+
+ Concise and simple point-and-click that allows quickly selecting and
+visualising data on the point.
+
+ Transformation of data series for visual comparison by the virtue of a
+single click.
+
+![](https://canvasjs.com/wp-content/uploads/images/gallery/javascript-charts/line/javascript-line-charts-graphs.png)
+
+
+
+
