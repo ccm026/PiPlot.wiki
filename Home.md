@@ -196,4 +196,5 @@ configuration.
 externalized configuration
 
  Absolutely no code generation and no requirement for XML configuration
+
 SpringApplication.run(Application.class, args);
